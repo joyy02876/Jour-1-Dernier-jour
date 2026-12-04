@@ -4636,3 +4636,303 @@ html.a11y-reduce-motion *::after {
     scroll-behavior: auto !important;
   }
 }
+
+/* Dark theme */
+html.theme-dark {
+  color-scheme: dark;
+  scrollbar-color: #33465e #0b1524;
+  --bg: #08101d;
+  --bg-deep: #0d1726;
+  --panel: #101b2b;
+  --ink: #e8eef7;
+  --ink-2: #c2cfdf;
+  --muted: #8da0b6;
+  --muted-2: #64748b;
+  --line: #203047;
+  --line-strong: #344a63;
+  --blue-soft: #152947;
+  --cyan-soft: #0b2d38;
+  --green-soft: #0d2a21;
+  --orange-soft: #31230d;
+  --red-soft: #371717;
+  --violet-soft: #221c42;
+  --slate-soft: #172436;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 18px 40px -24px rgba(0, 0, 0, 0.8);
+}
+
+html.theme-dark body {
+  background: radial-gradient(1200px 500px at 65% -10%, rgba(37, 99, 235, 0.08), transparent 60%), var(--bg);
+}
+
+html.theme-dark .link,
+html.theme-dark .timeline__link,
+html.theme-dark .case-id__link,
+html.theme-dark .person-card__name,
+html.theme-dark .backlink,
+html.theme-dark .closed-row,
+html.theme-dark .rejected-row,
+html.theme-dark .data-table a,
+html.theme-dark .callout a {
+  color: #7fb0ff;
+}
+
+html.theme-dark .link:hover,
+html.theme-dark .timeline__link:hover,
+html.theme-dark .case-id__link:hover,
+html.theme-dark .person-card__name:hover,
+html.theme-dark .backlink:hover,
+html.theme-dark .closed-row:hover,
+html.theme-dark .rejected-row:hover {
+  color: #a8c7ff;
+}
+
+html.theme-dark .topbar {
+  background: rgba(9, 17, 29, 0.88);
+  border-bottom-color: var(--line);
+}
+
+html.theme-dark .eyebrow {
+  color: #7fb0ff;
+}
+
+html.theme-dark .btn--secondary,
+html.theme-dark .kpi,
+html.theme-dark .mini-stat,
+html.theme-dark .pipe-card,
+html.theme-dark .board__count,
+html.theme-dark .tour__card,
+html.theme-dark .step__marker,
+html.theme-dark .closure-row,
+html.theme-dark .inv-item,
+html.theme-dark .attention__item,
+html.theme-dark .notif-card.is-unread,
+html.theme-dark .modal,
+html.theme-dark .toast,
+html.theme-dark .role-switch,
+html.theme-dark .role-menu,
+html.theme-dark .search-panel,
+html.theme-dark .searchbox__kbd,
+html.theme-dark .search-result__icon,
+html.theme-dark .tab.is-active,
+html.theme-dark .radio-card,
+html.theme-dark .check-row,
+html.theme-dark .check-row.is-selected,
+html.theme-dark .callout__icon,
+html.theme-dark .ring::before,
+html.theme-dark .profile-hero {
+  background: var(--panel);
+}
+
+html.theme-dark .btn--secondary:hover:not(:disabled),
+html.theme-dark .check-row:hover,
+html.theme-dark .radio-card.is-selected,
+html.theme-dark .role-switch:hover,
+html.theme-dark .searchbox:focus-within {
+  background: #17263a;
+  border-color: var(--line-strong);
+}
+
+html.theme-dark .input,
+html.theme-dark .select,
+html.theme-dark .textarea,
+html.theme-dark .search-field {
+  background: #132134;
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+
+html.theme-dark .input:hover,
+html.theme-dark .select:hover,
+html.theme-dark .textarea:hover {
+  border-color: #4a6382;
+}
+
+html.theme-dark .input[aria-invalid="true"],
+html.theme-dark .textarea[aria-invalid="true"],
+html.theme-dark .select[aria-invalid="true"] {
+  background: #2b1919;
+  border-color: #85443f;
+}
+
+html.theme-dark .check-box {
+  background: #132134;
+  border-color: #4a6382;
+}
+
+html.theme-dark .switch {
+  background: #3a4a5f;
+}
+
+html.theme-dark .switch.is-on {
+  background: var(--blue);
+}
+
+html.theme-dark .check-row.is-selected,
+html.theme-dark .radio-card.is-selected {
+  border-color: #3d639b;
+}
+
+html.theme-dark .tab__count {
+  background: #243349;
+  color: var(--ink-2);
+}
+
+html.theme-dark .data-table th {
+  background: #0d1929;
+}
+
+html.theme-dark .data-table tbody tr:hover {
+  background: #152235;
+}
+
+html.theme-dark .board__col {
+  background: #0e1a2a;
+  border-color: #1f3148;
+}
+
+html.theme-dark .pipeline__bar,
+html.theme-dark .retention-bar,
+html.theme-dark .progress {
+  background: #22324a;
+}
+
+html.theme-dark .pipeline__fill.is-muted {
+  background: #4a5f79;
+}
+
+html.theme-dark .callout--info {
+  background: #0c2833;
+  border-color: #174451;
+}
+
+html.theme-dark .callout--accent {
+  background: #101f3b;
+  border-color: #26436f;
+}
+
+html.theme-dark .callout--success {
+  background: #0f2a22;
+  border-color: #1f4a3b;
+}
+
+html.theme-dark .callout--warn {
+  background: #2e2412;
+  border-color: #574421;
+}
+
+html.theme-dark .callout--danger {
+  background: #301818;
+  border-color: #5b2a28;
+}
+
+html.theme-dark .badge--neutral,
+html.theme-dark .status--neutral {
+  background: #1b293b;
+  color: #cbd5e1;
+  border-color: #334155;
+}
+
+html.theme-dark .badge--info,
+html.theme-dark .status--info {
+  color: #a5e4f2;
+  border-color: #1d5262;
+}
+
+html.theme-dark .badge--accent,
+html.theme-dark .status--accent {
+  color: #bcd0ff;
+  border-color: #2b4a7a;
+}
+
+html.theme-dark .badge--success,
+html.theme-dark .status--success {
+  color: #a7e8c9;
+  border-color: #245c46;
+}
+
+html.theme-dark .badge--warn,
+html.theme-dark .status--warn {
+  color: #f3cf8a;
+  border-color: #5c4722;
+}
+
+html.theme-dark .badge--danger,
+html.theme-dark .status--danger {
+  color: #f4b4ae;
+  border-color: #64322e;
+}
+
+html.theme-dark .tone-neutral {
+  color: #94a3b8;
+}
+
+html.theme-dark .env-pill {
+  color: #6ee7b7;
+}
+
+html.theme-dark .profile-hero {
+  background:
+    radial-gradient(900px 200px at 100% 0%, rgba(37, 99, 235, 0.14), transparent 60%),
+    var(--panel);
+}
+
+html.theme-dark .monitor-hero {
+  background: linear-gradient(120deg, #0f2136, #122033);
+  border-color: #233b57;
+}
+
+html.theme-dark .closure-hero {
+  background: linear-gradient(120deg, #0d241d, #111f2d);
+  border-color: #1f4939;
+}
+
+html.theme-dark .pause-grid {
+  background: #2a1717;
+}
+
+html.theme-dark .inv-card {
+  background: #2c2412;
+}
+
+html.theme-dark .recap,
+html.theme-dark .retention-preview {
+  background: #152235;
+}
+
+html.theme-dark .quote {
+  background: #112038;
+}
+
+html.theme-dark .reminder-item.is-sent {
+  background: #10231d;
+}
+
+html.theme-dark .closure-row.is-done {
+  background: #0f2620;
+}
+
+html.theme-dark .closure-row.is-open {
+  background: #2b2111;
+}
+
+html.theme-dark .searchbox {
+  background: #132134;
+}
+
+html.theme-dark .modal,
+html.theme-dark .role-menu {
+  box-shadow: 0 26px 70px -22px rgba(0, 0, 0, 0.8);
+}
+
+html.theme-dark .role-option:hover {
+  background: #17263a;
+}
+
+html.theme-dark .role-option.is-active {
+  background: var(--blue-soft);
+}
+
+html.theme-dark .avatar {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08);
+}

@@ -801,6 +801,7 @@ export function buildSeed(nowMs = Date.now()) {
     clockOffsetMs: 0,
     session: { role: 'hr', employeeId: 'emp-1' },
     settings: {
+      appearance: { darkMode: false },
       standardRetentionDays: 30,
       extendedRetentionDays: 90,
       mailboxMonitoringDays: 30,

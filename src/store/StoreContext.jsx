@@ -52,11 +52,12 @@ export function StoreProvider({ children }) {
   useEffect(() => {
     const a = state.settings.accessibility;
     const root = document.documentElement;
+    root.classList.toggle('theme-dark', Boolean(state.settings.appearance?.darkMode));
     root.classList.toggle('a11y-large', Boolean(a.largeText));
     root.classList.toggle('a11y-contrast', Boolean(a.highContrast));
     root.classList.toggle('a11y-reduce-motion', Boolean(a.reduceMotion));
     root.classList.toggle('a11y-focus', Boolean(a.enhancedFocus));
-  }, [state.settings.accessibility]);
+  }, [state.settings.accessibility, state.settings.appearance]);
 
   const now = new Date(Date.now() + state.clockOffsetMs).toISOString();
 

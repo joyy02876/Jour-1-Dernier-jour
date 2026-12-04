@@ -24,6 +24,7 @@ export default function Settings() {
   const { push } = useToast();
   const settings = state.settings;
   const a11y = settings.accessibility;
+  const darkMode = Boolean(settings.appearance?.darkMode);
   const offsetDays = Math.round(state.clockOffsetMs / DAY_MS);
 
   const [standard, setStandard] = useState(String(settings.standardRetentionDays));
@@ -70,6 +71,11 @@ export default function Settings() {
   const setA11y = (key, value) => {
     act('SETTINGS_UPDATE', { patch: { accessibility: { [key]: value } } });
     push(value ? 'Accessibility option enabled.' : 'Accessibility option disabled.', { tone: 'info' });
+  };
+
+  const setDarkMode = (value) => {
+    act('SETTINGS_UPDATE', { patch: { appearance: { darkMode: value } } });
+    push(value ? 'Dark mode enabled.' : 'Light mode enabled.', { tone: 'info' });
   };
 
   return (
@@ -171,10 +177,17 @@ export default function Settings() {
 
           <Card className="settings-card">
             <SectionHeader
-              title="Accessibility"
+              title="Appearance & accessibility"
               sub="WCAG 2.2 AA is the design target. Preferences apply immediately across the application."
             />
             <div className="switch-list">
+              <Switch
+                id="a11y-dark"
+                label="Dark mode"
+                description="Switches the interface to a low-light palette. The preference is saved in this browser."
+                checked={darkMode}
+                onChange={setDarkMode}
+              />
               <Switch
                 id="a11y-large"
                 label="Increase text size"

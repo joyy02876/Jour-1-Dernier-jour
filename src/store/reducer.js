@@ -1126,6 +1126,9 @@ export function reducer(state, action) {
       if (patch.accessibility) {
         st.accessibility = { ...st.accessibility, ...patch.accessibility };
       }
+      if (patch.appearance) {
+        st.appearance = { ...st.appearance, ...patch.appearance };
+      }
       if (changedPolicy) {
         addAudit(s, action.now, {
           ...actorInfo(s),
