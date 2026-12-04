@@ -3,6 +3,7 @@ import { StoreProvider } from './store/StoreContext.jsx';
 import { ToastProvider } from './components/Toast.jsx';
 import Layout from './components/Layout.jsx';
 import WorkflowDetail from './components/WorkflowDetail.jsx';
+import Welcome from './pages/Welcome.jsx';
 import Overview from './pages/Overview.jsx';
 import Directory from './pages/Directory.jsx';
 import EmployeeProfile from './pages/EmployeeProfile.jsx';
@@ -16,6 +17,7 @@ import { useRoute, navigate } from './lib/router.js';
 import { Button, EmptyState } from './components/ui.jsx';
 
 const TITLES = {
+  welcome: 'LIFELINE · Every account has a beginning',
   overview: 'Overview',
   directory: 'Employee Directory',
   onboarding: 'Onboarding',
@@ -45,8 +47,12 @@ function Routes() {
     window.scrollTo({ top: 0, behavior: 'auto' });
     const main = document.getElementById('main');
     if (main && typeof main.focus === 'function') main.focus({ preventScroll: true });
-    document.title = `${TITLES[root] || 'Workflow'} · LIFELINE`;
+    document.title = root === 'welcome' ? TITLES.welcome : `${TITLES[root] || 'Workflow'} · LIFELINE`;
   }, [path, root]);
+
+  if (root === 'welcome') {
+    return <Welcome />;
+  }
 
   let page;
   switch (root) {

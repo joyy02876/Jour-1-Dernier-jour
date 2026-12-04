@@ -69,11 +69,13 @@ function Sidebar({ open, onClose }) {
   return (
     <aside className={cx('sidebar', open && 'is-open')} aria-label="Main navigation">
       <div className="sidebar__brand">
-        <LogoMark size={36} />
-        <div className="sidebar__brand-text">
-          <span className="sidebar__product">LIFELINE</span>
-          <span className="sidebar__tagline">FläktGroup lifecycle ops</span>
-        </div>
+        <a className="sidebar__brand-link" href="#/welcome" aria-label="LIFELINE — open the welcome page">
+          <LogoMark size={36} />
+          <span className="sidebar__brand-text">
+            <span className="sidebar__product">LIFELINE</span>
+            <span className="sidebar__tagline">FläktGroup lifecycle ops</span>
+          </span>
+        </a>
         <button type="button" className="sidebar__close" aria-label="Close navigation" onClick={onClose}>
           <Icon name="x" size={18} />
         </button>

@@ -9,14 +9,14 @@ export function navigate(to) {
 export function useRoute() {
   const getPath = () => {
     const raw = window.location.hash.replace(/^#/, '');
-    return raw || '/overview';
+    return raw || '/welcome';
   };
   const [path, setPath] = useState(getPath);
 
   useEffect(() => {
     const onChange = () => setPath(getPath());
     window.addEventListener('hashchange', onChange);
-    if (!window.location.hash) window.location.replace('#/overview');
+    if (!window.location.hash) window.location.replace('#/welcome');
     return () => window.removeEventListener('hashchange', onChange);
   }, []);
 
